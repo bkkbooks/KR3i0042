@@ -1,0 +1,41 @@
+canonical_identifier: bkk:krp/KR3i0042/v1
+canonical_location: https://kanripo.org/bkk/KR3i0042/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 菌譜
+  date: '2015-08-24 23:18:42.559639'
+  source:
+    repository: kanripo
+    path: KR3i0042
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3i0042_000.yaml, hash: 'sha256:b3e6ea3d90a8ab5a9e511e505d06ca62b2d1c66a8db80206d34d43be8f768deb'}
+  - {seq: 1, filename: KR3i0042_001.yaml, hash: 'sha256:3d5cfc78d5fa0d7f71579b54ca46814acbc7c39a562b181543d839eba3e1c2fa'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3i0042_001.markers.yaml, hash: 'sha256:e9b4cb52f8b9a6f54a668d97188f836cb3b6e3ec8aceaa5c8e0ed63dd027efba'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3i0042_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 827
+  label: 菌譜
+  type: section
+  level: 1
+hash: sha256:fdc6218ed026ce815987e315ad56a26d9a8ca0e9d2f404efebe731ec82d7323f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

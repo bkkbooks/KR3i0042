@@ -1,0 +1,35 @@
+canonical_identifier: bkk:krp/KR3i0042/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3i0042/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 菌譜
+  date: '2015-08-24 23:18:42.559639'
+  source:
+    repository: kanripo
+    path: KR3i0042
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3i0042_000-WYG.yaml, hash: 'sha256:6dfb56d4edc8bd3c493bb71350663185763d9fdf180e5d3a07a61eca8c3abc62'}
+  - {seq: 1, filename: KR3i0042_001-WYG.yaml, hash: 'sha256:ff01a02dd3cf19347dd0a45b431a6778703c3619f37d5bad60f1c373a25f8461'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3i0042_001-WYG.markers.yaml, hash: 'sha256:9d5f3e7f6d6078c7c4334964907eb52dd811fb9768698b2b0da113719609c439'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3i0042_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 827
+  label: 菌譜
+  type: section
+  level: 1
+hash: sha256:e45ba0585dccbc4abf549708855ce1beea5342905ccde18190425695cee08ea4
